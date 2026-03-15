@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf</title>
+    <link rel="stylesheet" href="file2.css">
+</head>
+<body>
+    <h1>📖📎 Bookshelf </h1>
+    <hr>
+    <h2>📝 Add book:</h2>
+    <div class="bookshelf">
+        <form action="">
+            <ul>
+            <li><input type="text" placeholder="◾️Book Title" id="title"></li><br>
+            <li><input type="text" placeholder="◾️Author Name" id="auteur"></li><br>
+            <li><input type="text" placeholder="◾️Publication Date" id="pub"></li><br>
+            <li><input type="text" placeholder="◾️Written Date" id="writ"></li><br>
+            <li><textarea placeholder="◾️Short Summary (2-3 lines)" id="sumry"></textarea></li><br>
+            <li><input type="text" placeholder="◾️Document Link (URL or PDF)" id="doc"></li><br>
+        </ul>
+        <button onclick="addbook()" type="button" id="addBtn">Add Book</button><br>
+        </form>
+    </div><br>
+    <hr>
+    <h2>🔍 The books you added: </h2>
+    <div id="books"></div><br>
+
+    <script src="file3.js"></script>
+    
+</body>
+</html>
